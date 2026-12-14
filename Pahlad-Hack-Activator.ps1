@@ -236,6 +236,21 @@ function Show-Banner {
     Write-Host ''
 }
 
+function Start-Mas {
+    $raw = 'https://raw.githubusercontent.com/yogeshshah842-123/Microsoft-Activation-Scripts-windows-activate/main/MAS/All-In-One-Version-KL/MAS_AIO.cmd'
+    $local = if ($PSScriptRoot) { Join-Path $PSScriptRoot 'MAS\All-In-One-Version-KL\MAS_AIO.cmd' } else { '' }
+    $path = $local
+    if (-not ($path -and (Test-Path $path))) {
+        $path = Join-Path $env:TEMP 'PAHLAD_MAS_AIO.cmd'
+        try { Invoke-WebRequest -Uri $raw -OutFile $path -UseBasicParsing } catch { $path = $null }
+    }
+    if ($path -and (Test-Path $path)) {
+        & cmd.exe /c "`"$path`""
+    } else {
+        irm $masUrl | iex
+    }
+}
+
 function Show-Menu {
     Write-Host ''
     Write-Host '  +==================================================+' -ForegroundColor DarkGreen
@@ -285,7 +300,7 @@ try {
                 Write-Host '  [test] MAS launch skipped (PAHLAD_SKIP_MAS=1).' -ForegroundColor DarkGray
             } else {
                 Clear-Host
-                irm $masUrl | iex
+                Start-Mas
             }
         }
         '2' {

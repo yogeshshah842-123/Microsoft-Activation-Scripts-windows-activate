@@ -117,8 +117,8 @@ exit /b
 ::========================================================================================================================================
 
 cls
-color 07
-title  Microsoft_Activation_Scripts %masver%
+color 0A
+title  PAHLAD HACK %masver%
 
 set _args=
 set _elev=
@@ -426,9 +426,15 @@ goto dk_done
 :MainMenu
 
 cls
-color 07
-title  Microsoft %blank%Activation %blank%Scripts %masver%
+color 0A
+title  PAHLAD HACK %masver%
 if not defined terminal mode 76, 34
+echo:
+echo:   ============================================================
+echo:      P A H L A D   H A C K   ::   A C T I V A T O R
+echo:   ============================================================
+echo:              engine: Microsoft Activation Scripts %masver%
+echo:
 
 if exist "%SystemRoot%\Servicing\Packages\Microsoft-Windows-Server*Edition~*.mum" set _serexist=1
 if exist "%SystemRoot%\Servicing\Packages\Microsoft-Windows-*EvalEdition~*.mum" set _evalexist=1
@@ -461,7 +467,7 @@ echo:
 echo:
 echo:       ______________________________________________________________
 echo:
-echo:                 Activation Methods:
+echo:             PAHLAD HACK :: Activation Methods:
 echo:
 if defined _hwidgo (
 call :dk_color3 %_White% "             [1] " %_Green% "HWID" %_White% "                - Windows"
@@ -660,7 +666,7 @@ set _NoEditionChange=0
 ::========================================================================================================================================
 
 cls
-color 07
+color 0A
 title  HWID Activation %masver%
 
 set _args=
@@ -2471,7 +2477,7 @@ set _rem=0
 ::========================================================================================================================================
 
 cls
-color 07
+color 0A
 title  Ohook Activation %masver%
 
 set _args=
@@ -4336,7 +4342,7 @@ set "_debug=0"
 ::========================================================================================================================================
 
 cls
-color 07
+color 0A
 set KS=K%blank%MS
 title  TSforge Activation %masver%
 
@@ -12138,7 +12144,7 @@ set _port=
 ::========================================================================================================================================
 
 cls
-color 07
+color 0A
 set KS=K%blank%MS
 title  Online %KS% Activation %masver%
 

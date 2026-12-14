@@ -1,6 +1,6 @@
 <h1 align="center">PAHLAD HACK</h1>
 
-<p align="center">Hacker-style animated launcher with sound and a mini menu for Microsoft Activation Scripts.</p>
+<p align="center">Hacker-style animated launcher with sound, a mini menu, and a PAHLAD-branded MAS activation menu.</p>
 
 ## Run
 
