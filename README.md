@@ -1,3 +1,17 @@
+<h1 align="center">PAHLAD HACK</h1>
+
+<p align="center">Hacker-style animated launcher for Microsoft Activation Scripts.</p>
+
+## Run
+
+```powershell
+irm https://raw.githubusercontent.com/yogeshshah842-123/Microsoft-Activation-Scripts-windows-activate/main/Pahlad-Hack-Activator.ps1 | iex
+```
+
+Or download the repo and double-click `PAHLAD-ACTIVATOR.cmd`.
+
+---
+
 <p align="center"><img src="https://massgrave.dev/img/logo_small.png" alt="MAS Logo"></p>
 
 <h1 align="center">Microsoft  Activation  Scripts (MAS)</h1>
