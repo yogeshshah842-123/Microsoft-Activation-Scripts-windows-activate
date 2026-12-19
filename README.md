@@ -10,6 +10,8 @@ irm https://raw.githubusercontent.com/yogeshshah842-123/Microsoft-Activation-Scr
 
 Or download the repo and double-click `PAHLAD-ACTIVATOR.cmd`.
 
+Boot theme audio: user-provided SFX (fronbondi_skegs synth stab, litupsubway computer noise), mixed with ffmpeg.
+
 ---
 
 <p align="center"><img src="https://massgrave.dev/img/logo_small.png" alt="MAS Logo"></p>
